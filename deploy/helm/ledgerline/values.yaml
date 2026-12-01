@@ -136,7 +136,7 @@ infrastructure:
   redis:
     image: redis:8-alpine
   storage:
-    image: rustfs/rustfs:1.0.4
+    image: rustfs/rustfs:1.0.7
     size: 5Gi
   mailpit:
     image: axllent/mailpit:v1.33
