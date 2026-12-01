@@ -128,7 +128,7 @@ infrastructure:
   enabled: true
   storageClass: ""
   postgres:
-    image: postgres:18-alpine
+    image: postgres:19-alpine
     storage: 5Gi
   kafka:
     image: apache/kafka:4.1.0
